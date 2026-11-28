@@ -4,7 +4,7 @@ import { DocText, PageHero } from "@/components/site-layout";
 import { Notice } from "@/components/notices";
 import { getSiteTexts } from "@/lib/admin.functions";
 
-const REGULAMIN_URL = "https://adyhoqvmkrinjsyczmuc.supabase.co/storage/v1/object/public/site-assets/konkurs/regulamin-serwisu.pdf";
+const REGULAMIN_URL = "https://adyhoqvmkrinjsyczmuc.supabase.co/storage/v1/object/public/site-assets/konkurs/regulamin-serwisu.pdf?v=20261128";
 
 export const Route = createFileRoute("/regulamin")({
   loader: async () => {

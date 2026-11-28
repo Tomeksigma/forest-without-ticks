@@ -4,8 +4,8 @@ import { DocText, PageHero } from "@/components/site-layout";
 import { Notice } from "@/components/notices";
 import { getSiteTexts } from "@/lib/admin.functions";
 
-const POLITYKA_URL      = "https://adyhoqvmkrinjsyczmuc.supabase.co/storage/v1/object/public/site-assets/konkurs/polityka-prywatnosci.pdf";
-const KLAUZULA_RODO_URL = "https://adyhoqvmkrinjsyczmuc.supabase.co/storage/v1/object/public/site-assets/konkurs/klauzula-rodo.pdf";
+const POLITYKA_URL      = "https://adyhoqvmkrinjsyczmuc.supabase.co/storage/v1/object/public/site-assets/konkurs/polityka-prywatnosci.pdf?v=20261128";
+const KLAUZULA_RODO_URL = "https://adyhoqvmkrinjsyczmuc.supabase.co/storage/v1/object/public/site-assets/konkurs/klauzula-rodo.pdf?v=20261128";
 
 export const Route = createFileRoute("/polityka-prywatnosci")({
   loader: async () => {

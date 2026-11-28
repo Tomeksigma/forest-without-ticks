@@ -8,9 +8,7 @@ Administratorem danych osobowych przetwarzanych w związku z organizacją i prze
 
 Olivia Moritz, osoba fizyczna, Organizator Konkursu.
 
-Kontakt w sprawach związanych z ochroną danych osobowych:
-
-s097260@student.wum.edu.pl
+Kontakt w sprawach związanych z ochroną danych osobowych: s097260@student.wum.edu.pl
 
 2. Zakres przetwarzanych danych
 
@@ -20,7 +18,7 @@ a) dane uczestnika – imię, nazwisko, wiek, nazwa i miejscowość szkoły, kla
 
 b) dane przedstawiciela ustawowego uczestnika niepełnoletniego – imię, nazwisko, informacja o rodzaju przedstawicielstwa oraz dane kontaktowe;
 
-c) dane związane z uczestnictwem – zgłoszona praca, identyfikator potwierdzający ukończenie ścieżki edukacyjnej, informacje niezbędne do weryfikacji spełnienia warunków konkursu;
+c) dane związane z uczestnictwem – zgłoszona praca, dane zawarte w imiennym certyfikacie potwierdzającym ukończenie ścieżki edukacyjnej, informacje niezbędne do weryfikacji spełnienia warunków konkursu;
 
 d) dane związane z oceną i rozstrzygnięciem – numer zgłoszenia, punktacja, miejsce w Konkursie, korespondencja dotycząca zgłoszenia;
 
@@ -28,39 +26,31 @@ e) dane niezbędne do przekazania nagrody, pozyskiwane od laureatów wyłącznie
 
 f) dane osób współpracujących przy organizacji Konkursu, w szczególności członków Komisji oraz osób kontaktowych ze szkół.
 
+g) Informacje i dokumenty niezbędne do wyjaśnienia uzasadnionych wątpliwości dotyczących autentyczności zgłoszenia, autorstwa pracy konkursowej, uprawnień do wykorzystanych materiałów oraz spełnienia warunków uczestnictwa.
+
 Administrator nie wymaga od uczestników przekazywania informacji o stanie zdrowia.
 
 3. Cele i podstawy prawne przetwarzania
 
 Dane osobowe będą przetwarzane w następujących celach:
 
-a) Organizacja i przeprowadzenie Konkursu
-
-Obejmuje to przyjmowanie zgłoszeń, kontakt z uczestnikami, weryfikację warunków uczestnictwa, ocenę prac, wyłonienie laureatów, ogłoszenie wyników i przekazanie nagród.
+a) Organizacja i przeprowadzenie Konkursu Obejmuje to przyjmowanie zgłoszeń, kontakt z uczestnikami, weryfikację warunków uczestnictwa, ocenę prac, wyłonienie laureatów, ogłoszenie wyników i przekazanie nagród.
 
 Podstawa prawna: art. 6 ust. 1 lit. f RODO – prawnie uzasadniony interes Administratora polegający na organizacji, prawidłowym przeprowadzeniu i udokumentowaniu Konkursu, z uwzględnieniem praw i interesów małoletnich.
 
-b) Weryfikacja udziału osoby małoletniej
-
-Obejmuje potwierdzenie uprawnienia przedstawiciela ustawowego oraz udokumentowanie wymaganej zgody na udział i czynności związane z prawami autorskimi.
+b) Weryfikacja udziału osoby małoletniej Obejmuje potwierdzenie uprawnienia przedstawiciela ustawowego oraz udokumentowanie wymaganej zgody na udział i czynności związane z prawami autorskimi.
 
 Podstawa prawna: art. 6 ust. 1 lit. f RODO – prawnie uzasadniony interes Administratora polegający na zapewnieniu zgodnego z prawem udziału uczestników.
 
-c) Realizacja obowiązków wynikających z przepisów prawa
-
-Obejmuje w szczególności wymagane obowiązki podatkowe, dokumentacyjne lub związane z ochroną małoletnich.
+c) Realizacja obowiązków wynikających z przepisów prawa Obejmuje w szczególności wymagane obowiązki podatkowe, dokumentacyjne lub związane z ochroną małoletnich.
 
 Podstawa prawna: art. 6 ust. 1 lit. c RODO – w zakresie, w jakim określony obowiązek wynika z właściwego przepisu prawa.
 
-d) Rozpatrywanie reklamacji i ochrona praw
-
-Obejmuje dokumentowanie przebiegu Konkursu, rozpatrywanie reklamacji oraz ustalenie, dochodzenie lub obronę przed roszczeniami.
+d) Rozpatrywanie reklamacji i ochrona praw Obejmuje dokumentowanie przebiegu Konkursu, rozpatrywanie reklamacji oraz ustalenie, dochodzenie lub obronę przed roszczeniami. Przetwarzanie może obejmować również wyjaśnianie zgłoszeń dotyczących naruszenia Regulaminu Konkursu, weryfikację praw do prac konkursowych oraz rozpatrywanie zgłoszeń dotyczących naruszenia praw osób trzecich.
 
 Podstawa prawna: art. 6 ust. 1 lit. f RODO.
 
-e) Dodatkowa publikacja danych uczestników
-
-Imię, nazwisko i nazwa szkoły uczestnika mogą być publikowane w Serwisie oraz materiałach informacyjnych Konkursu wyłącznie po uzyskaniu odrębnej, dobrowolnej zgody (art. 6 ust. 1 lit. a RODO). W przypadku małoletnich zgodę dokumentuje właściwy przedstawiciel ustawowy, z uwzględnieniem praw i stanowiska dziecka.
+e) Dodatkowa publikacja danych uczestników Imię, nazwisko i nazwa szkoły uczestnika mogą być publikowane w Serwisie oraz materiałach informacyjnych Konkursu wyłącznie po uzyskaniu odrębnej, dobrowolnej zgody (art. 6 ust. 1 lit. a RODO). W przypadku małoletnich zgodę dokumentuje właściwy przedstawiciel ustawowy, z uwzględnieniem praw i stanowiska dziecka.
 
 Brak zgody nie wpływa na udział, ocenę ani nagrodę. Zgodę można w dowolnym momencie wycofać przez kontakt z Administratorem; wycofanie nie wpływa na zgodność z prawem przetwarzania przed wycofaniem.
 
@@ -78,6 +68,8 @@ d) dostawcom usług związanych z przekazaniem nagród, w zakresie niezbędnym d
 
 e) uprawnionym instytucjom i organom, jeżeli obowiązek udostępnienia danych wynika z przepisów prawa.
 
+f)  podmiotom świadczącym pomoc prawną lub usługi ubezpieczeniowe, jeżeli przekazanie danych jest niezbędne do ustalenia, dochodzenia lub obrony przed roszczeniami albo realizacji ochrony ubezpieczeniowej.
+
 Dane uczestników nie będą przekazywane wszystkim szkołom uczestniczącym w Projekcie.
 
 Dane identyfikujące uczestników, których publikacja została objęta zgodą, mogą być dostępne publicznie dla odbiorców Internetu. Jeżeli dane są publikowane w Serwisie, w ich technicznym udostępnianiu mogą uczestniczyć dostawcy hostingu i systemu zarządzania treścią.
@@ -86,11 +78,13 @@ Dane identyfikujące uczestników, których publikacja została objęta zgodą, 
 
 Dane uczestników będą przechowywane przez okres konieczny do przyjęcia zgłoszeń, przeprowadzenia Konkursu, rozstrzygnięcia wyników, przekazania nagród i rozpatrzenia reklamacji.
 
-Po zakończeniu Konkursu dane będą przechowywane wyłącznie w zakresie i przez czas uzasadniony udokumentowanymi obowiązkami prawnymi, ewentualnymi roszczeniami lub obowiązkami dotyczącymi rozliczenia Projektu, lecz nie dłuższy niż 12 miesięcy.
+Po zakończeniu Konkursu zwykłą dokumentację zgłoszeń przechowuje się nie dłużej niż 12 miesięcy, chyba że dalsze przechowywanie jest niezbędne ze względu na obowiązek prawny lub konkretne roszczenie. Dokumentację licencji i uzgodnień autorstwa przechowuje się w niezbędnym zakresie przez okres licencji (5 lat od zgłoszenia), a następnie tylko przez okres uzasadniony obowiązkiem prawnym lub roszczeniem. Podstawą jest art. 6 ust. 1 lit. f RODO (wykazanie uprawnień i ochrona praw) lub lit. c w zakresie obowiązku prawnego.
 
-Po upływie właściwego okresu dane zostaną usunięte lub poddane skutecznej anonimizacji, chyba,że dalsze przechowywanie będzie prawnie wymagane.
+W przypadku powstania sporu, zgłoszenia roszczenia lub wszczęcia postępowania dane niezbędne do ustalenia, dochodzenia lub obrony przed roszczeniami mogą być przechowywane przez okres uzasadniony charakterem sprawy, właściwymi terminami przedawnienia oraz czasem trwania postępowania.
 
-Publikacja danych na podstawie zgody trwa do jej wycofania albo do zakończenia określonego i zakomunikowanego okresu publikacji 12 miesięcy. Po skutecznym wycofaniu zgody Administrator usuwa dane identyfikujące z kontrolowanych przez siebie miejsc publikacji bez zbędnej zwłoki, z uwzględnieniem ograniczeń dotyczących kopii i archiwizacji przez osoby trzecie.
+Po upływie właściwego okresu dane zostaną usunięte lub poddane skutecznej anonimizacji, chyba że dalsze przechowywanie będzie prawnie wymagane.
+
+Publikacja danych na podstawie zgody trwa do jej wycofania albo do upływu 12 miesięcy od pierwszej publikacji. Po skutecznym wycofaniu zgody Administrator usuwa dane identyfikujące z kontrolowanych przez siebie miejsc publikacji bez zbędnej zwłoki, z uwzględnieniem ograniczeń dotyczących kopii i archiwizacji przez osoby trzecie.
 
 6. Prawa osoby, której dane dotyczą
 
@@ -110,9 +104,7 @@ f) cofnięcia zgody, jeżeli określone przetwarzanie odbywa się na podstawie z
 
 g) przenoszenia danych, wyłącznie gdy spełnione są ustawowe przesłanki tego prawa.
 
-Żądania dotyczące danych osobowych można kierować na adres:
-
-s097260@student.wum.edu.pl
+Żądania dotyczące danych osobowych można kierować na adres: s097260@student.wum.edu.pl
 
 7. Prawo do wniesienia skargi
 
@@ -136,7 +128,7 @@ Ocena prac konkursowych będzie dokonywana przez Komisję Konkursową.
 
 Jeżeli wykorzystywane rozwiązania technologiczne będą wiązały się z przekazywaniem danych do państw spoza Europejskiego Obszaru Gospodarczego, Administrator zapewni zgodność takiego przekazywania z rozdziałem V RODO i przekaże wymagane informacje.
 
-Klauzulę należy udostępnić uczestnikom pełnoletnim i przedstawicielom ustawowym małoletnich przed otrzymaniem zgłoszenia i danych osobowych.
+Klauzula jest udostępniana uczestnikom i przedstawicielom ustawowym przed zgłoszeniem, a małoletnim również w zrozumiałej dla nich formie.
 
 11. Informacja dla rodziców i uczestników małoletnich
 
@@ -146,9 +138,9 @@ Rodzic lub opiekun prawny może kontaktować się z Administratorem we wszystkic
 
 Administrator dokłada szczególnej staranności do ochrony danych i prywatności małoletnich uczestników.
 
-Informacja uzupełniająca dla osób kontaktowych ze szkół
+12. Ochrona małoletnich – dokumentacja odrębna od zgłoszeń. Dane dotyczące interwencji, zgłoszeń zagrożeń i weryfikacji współpracowników są przetwarzane w zakresie wymaganym przez przepisy (art. 6 ust. 1 lit. c RODO), a w pozostałym niezbędnym zakresie dla ochrony dziecka i praw osób (lit. f). Dane szczególnych kategorii oraz dane o wyrokach przetwarza się wyłącznie przy spełnieniu odpowiednich przesłanek art. 9 lub 10 RODO. Dostęp mają wyłącznie osoby uprawnione i właściwe organy. Okres przechowywania wynika z obowiązków prawnych i celu interwencji, niezależnie od okresu dokumentacji konkursowej. Osobom objętym tymi procesami przekazuje się informacje dostosowane do konkretnego przypadku.
 
-Dane osób reprezentujących szkoły i wyznaczonych do kontaktu, w szczególności imię, nazwisko, stanowisko i służbowe dane kontaktowe, są przetwarzane przez Olivię Moritz w celu nawiązania i realizacji współpracy związanej z Projektem.
+Informacja uzupełniająca dla osób kontaktowych ze szkół Dane osób reprezentujących szkoły i wyznaczonych do kontaktu, w szczególności imię, nazwisko, stanowisko i służbowe dane kontaktowe, są przetwarzane przez Olivię Moritz w celu nawiązania i realizacji współpracy związanej z Projektem.
 
 Podstawą prawną jest art. 6 ust. 1 lit. f RODO, tj. prawnie uzasadniony interes Administratora polegający na organizacji współpracy ze szkołami.
 

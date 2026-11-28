@@ -8,11 +8,11 @@ import { getSiteTexts } from "@/lib/admin.functions";
 
 const SUPABASE_STORAGE = "https://adyhoqvmkrinjsyczmuc.supabase.co/storage/v1/object/public/site-assets";
 
-const DEFAULT_DOC_URL            = `${SUPABASE_STORAGE}/konkurs/regulamin-konkursu.pdf`;
-const DEFAULT_ADULT_FORM_URL     = `${SUPABASE_STORAGE}/konkurs/formularz-pelnoletni.docx`;
-const DEFAULT_MINOR_FORM_URL     = `${SUPABASE_STORAGE}/konkurs/formularz-niepelnoletni.docx`;
-const DEFAULT_PRIVACY_CLAUSE_URL = `${SUPABASE_STORAGE}/konkurs/klauzula-rodo.pdf`;
-const DEFAULT_CHILD_PROT_URL     = `${SUPABASE_STORAGE}/konkurs/standardy-ochrony.pdf`;
+const DEFAULT_DOC_URL            = `${SUPABASE_STORAGE}/konkurs/regulamin-konkursu.pdf?v=20261128`;
+const DEFAULT_ADULT_FORM_URL     = `${SUPABASE_STORAGE}/konkurs/formularz-pelnoletni.docx?v=20261128`;
+const DEFAULT_MINOR_FORM_URL     = `${SUPABASE_STORAGE}/konkurs/formularz-niepelnoletni.docx?v=20261128`;
+const DEFAULT_PRIVACY_CLAUSE_URL = `${SUPABASE_STORAGE}/konkurs/klauzula-rodo.pdf?v=20261128`;
+const DEFAULT_CHILD_PROT_URL     = `${SUPABASE_STORAGE}/konkurs/standardy-ochrony.pdf?v=20261128`;
 
 export const Route = createFileRoute("/konkurs")({
   loader: async () => {
