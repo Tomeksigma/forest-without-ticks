@@ -12,7 +12,8 @@ const nav = [
   { to: "/strefa-edukacji", label: "Strefa Edukacji" },
   { to: "/ciekawostki", label: "Ciekawostki" },
   { to: "/mapa", label: "Mapa kleszczy" },
-  { to: "/materialy-wideo", label: "Materiały wideo" },
+  // Ukryte tymczasowo na prośbę użytkownika — do przywrócenia później:
+  // { to: "/materialy-wideo", label: "Materiały wideo" },
   { to: "/symulator", label: "Symulator" },
   { to: "/konkurs", label: "Konkurs" },
   { to: "/galeria", label: "Galeria prac" },
