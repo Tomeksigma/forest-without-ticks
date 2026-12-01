@@ -74,25 +74,97 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   );
 }
 
+const SITE_URL = "https://uwagakleszcze.pl";
+
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Uwaga Kleszcz!" },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Work+Sans:wght@400;500;600&display=swap" },
-      { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon-32x32.png?v=2", type: "image/png", sizes: "32x32" },
-      { rel: "icon", href: "/favicon.png?v=2", type: "image/png", sizes: "512x512" },
-      { rel: "icon", href: "/favicon.ico?v=2", type: "image/x-icon" },
-      { rel: "apple-touch-icon", href: "/apple-touch-icon.png?v=2", sizes: "180x180" },
-    ],
-  }),
+  head: ({ matches }) => {
+    const leafMatch = matches[matches.length - 1];
+    const isNotFound =
+      matches.length <= 1 ||
+      matches.some((m) => m.status === "notFound" || Boolean(m._notFound));
+    const rawPath = leafMatch?.pathname || "/";
+    const normalizedPath =
+      rawPath === "/" ? "/" : `/${rawPath.replace(/^\/+|\/+$/g, "")}`;
+    const isNoIndexRoute = normalizedPath === "/admin" || isNotFound;
+    const canonicalUrl = `${SITE_URL}${normalizedPath}`;
+
+    return {
+      meta: [
+        { charSet: "utf-8" },
+        { name: "viewport", content: "width=device-width, initial-scale=1" },
+        { title: "Uwaga Kleszcz!" },
+        { property: "og:type", content: "website" },
+        { property: "og:site_name", content: "Uwaga Kleszcz!" },
+        { property: "og:locale", content: "pl_PL" },
+        ...(!isNoIndexRoute
+          ? [{ property: "og:url", content: canonicalUrl }]
+          : []),
+        { name: "twitter:card", content: "summary_large_image" },
+        ...(normalizedPath === "/" && !isNotFound
+          ? [
+              {
+                "script:ld+json": {
+                  "@context": "https://schema.org",
+                  "@graph": [
+                    {
+                      "@type": "WebSite",
+                      "@id": `${SITE_URL}/#website`,
+                      url: `${SITE_URL}/`,
+                      name: "Uwaga Kleszcz!",
+                      alternateName: [
+                        "Uwaga Kleszcz",
+                        "Uwaga Kleszcze",
+                        "uwagakleszcze.pl",
+                      ],
+                      description:
+                        "Projekt edukacyjny dla uczniów techników leśnych: Strefa Edukacji, mapa kleszczy, symulator decyzji i ogólnopolski konkurs na mural.",
+                      inLanguage: "pl-PL",
+                    },
+                    {
+                      "@type": "EducationalOrganization",
+                      "@id": `${SITE_URL}/#organization`,
+                      name: "Uwaga Kleszcz!",
+                      alternateName: "Uwaga Kleszcze",
+                      url: `${SITE_URL}/`,
+                      logo: `${SITE_URL}/favicon.png`,
+                    },
+                  ],
+                },
+              },
+            ]
+          : []),
+      ],
+      links: [
+        ...(!isNoIndexRoute
+          ? [{ rel: "canonical", href: canonicalUrl }]
+          : []),
+        { rel: "preconnect", href: "https://fonts.googleapis.com" },
+        {
+          rel: "stylesheet",
+          href: "https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Work+Sans:wght@400;500;600&display=swap",
+        },
+        { rel: "stylesheet", href: appCss },
+        {
+          rel: "icon",
+          href: "/favicon-32x32.png?v=2",
+          type: "image/png",
+          sizes: "32x32",
+        },
+        {
+          rel: "icon",
+          href: "/favicon.png?v=2",
+          type: "image/png",
+          sizes: "512x512",
+        },
+        { rel: "icon", href: "/favicon.ico?v=2", type: "image/x-icon" },
+        {
+          rel: "apple-touch-icon",
+          href: "/apple-touch-icon.png?v=2",
+          sizes: "180x180",
+        },
+      ],
+    };
+  },
   shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,

@@ -12,6 +12,13 @@
   VITE_SUPABASE_URL = "https://adyhoqvmkrinjsyczmuc.supabase.co"
   VITE_SUPABASE_PROJECT_ID = "adyhoqvmkrinjsyczmuc"
 
+# Redirect default Netlify subdomain to primary custom domain (canonical SEO)
+[[redirects]]
+  from = "https://uwagakleszcze.netlify.app/*"
+  to = "https://uwagakleszcze.pl/:splat"
+  status = 301
+  force = true
+
 # Proxy Lovable Assets (e.g. videos and external assets) to Lovable CDN
 [[redirects]]
   from = "/__l5e/assets-v1/*"
