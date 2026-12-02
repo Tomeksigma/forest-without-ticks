@@ -32,6 +32,23 @@ const tiles = [
   { to: "/dla-nauczycieli", t: "Dla nauczycieli", d: "Dwie interaktywne lekcje: 15 i 45 minut." },
 ] as const;
 
+function parseSectionHeading(block: string): string | null {
+  const mdMatch = block.match(/^#{1,3}\s+(.+)$/);
+  if (mdMatch?.[1]) return mdMatch[1].replace(/\*\*/g, "").trim();
+
+  const boldMatch = block.match(/^\*\*(.+)\*\*$/);
+  if (boldMatch?.[1] && boldMatch[1].length <= 60) return boldMatch[1].trim();
+
+  if (
+    block.length <= 50 &&
+    !/[.,;!?…”"()]$/.test(block) &&
+    !/^\d/.test(block)
+  ) {
+    return block;
+  }
+  return null;
+}
+
 function Home() {
   const { texts } = Route.useLoaderData();
   const heroImage = texts["homepage.hero_image"] || defaultHero;
@@ -58,7 +75,19 @@ function Home() {
       </section>
       <section className="mx-auto max-w-3xl px-6 py-16">
         <h2 className="mb-6 text-3xl font-semibold">O projekcie</h2>
-        <div className="space-y-4 text-lg leading-relaxed">{paras.map((p, i) => <p key={i}>{p}</p>)}</div>
+        <div className="space-y-4 text-lg leading-relaxed">
+          {paras.map((p, i) => {
+            const heading = parseSectionHeading(p);
+            if (heading) {
+              return (
+                <h2 key={i} className="pt-6 pb-2 text-3xl font-semibold">
+                  {heading}
+                </h2>
+              );
+            }
+            return <p key={i}>{p}</p>;
+          })}
+        </div>
       </section>
       <section className="mx-auto grid max-w-5xl gap-4 px-6 sm:grid-cols-2 lg:grid-cols-3">
         {tiles.map((x) => (
