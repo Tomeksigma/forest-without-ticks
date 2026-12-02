@@ -184,6 +184,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/admin'
     | '/certyfikat'
     | '/ciekawostki'
     | '/dla-nauczycieli'
@@ -201,6 +202,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/admin'
     | '/certyfikat'
     | '/ciekawostki'
     | '/dla-nauczycieli'
@@ -219,6 +221,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdminRoute: typeof AdminRoute
   CertyfikatRoute: typeof CertyfikatRoute
   CiekawostkiRoute: typeof CiekawostkiRoute
   DlaNauczycieliRoute: typeof DlaNauczycieliRoute
