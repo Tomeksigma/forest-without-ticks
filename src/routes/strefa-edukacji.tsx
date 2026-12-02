@@ -23,9 +23,9 @@ export const Route = createFileRoute("/strefa-edukacji")({
   },
   head: () => ({
     meta: [
-      { title: "Strefa Edukacji – Uwaga Kleszcz!" },
+      { title: "Strefa Edukacji – Uwaga Kleszcze!" },
       { name: "description", content: "Trzy moduły o kleszczach, boreliozie i KZM dla uczniów techników leśnych. Quizy, certyfikat i konkurs na mural." },
-      { property: "og:title", content: "Strefa Edukacji – Uwaga Kleszcz!" },
+      { property: "og:title", content: "Strefa Edukacji – Uwaga Kleszcze!" },
       { property: "og:description", content: "Naucz się chronić zdrowie podczas praktyk leśnych." },
     ],
   }),

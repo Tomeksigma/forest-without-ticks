@@ -7,9 +7,9 @@ import stats from "@/data/zachorowania-2024.json";
 export const Route = createFileRoute("/mapa")({
   head: () => ({
     meta: [
-      { title: "Mapa zachorowań na boreliozę w Polsce 2024 – Uwaga Kleszcz!" },
+      { title: "Mapa zachorowań na boreliozę w Polsce 2024 – Uwaga Kleszcze!" },
       { name: "description", content: "Interaktywna mapa województw: liczba zachorowań i zapadalność na boreliozę w 2024 r. według NIZP PZH–PIB / GIS." },
-      { property: "og:title", content: "Mapa zachorowań na boreliozę – Uwaga Kleszcz!" },
+      { property: "og:title", content: "Mapa zachorowań na boreliozę – Uwaga Kleszcze!" },
       { property: "og:description", content: "Sprawdź dane o boreliozie w swoim województwie i poznaj zasady profilaktyki." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

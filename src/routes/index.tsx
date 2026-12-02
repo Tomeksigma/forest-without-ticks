@@ -14,9 +14,9 @@ export const Route = createFileRoute("/")({
   },
   head: () => ({
     meta: [
-      { title: "Uwaga Kleszcz! – Zauważ ryzyko, zanim kleszcz zauważy Ciebie" },
+      { title: "Uwaga Kleszcze! – Zauważ ryzyko, zanim kleszcz zauważy Ciebie" },
       { name: "description", content: "Projekt edukacyjny dla uczniów techników leśnych: Strefa Edukacji, mapa kleszczy, symulator decyzji i ogólnopolski konkurs na mural." },
-      { property: "og:title", content: "Uwaga Kleszcz! – projekt edukacyjny" },
+      { property: "og:title", content: "Uwaga Kleszcze! – projekt edukacyjny" },
       { property: "og:description", content: "Zauważ ryzyko, zanim kleszcz zauważy Ciebie – Nie odkładaj – Działaj!" },
     ],
   }),

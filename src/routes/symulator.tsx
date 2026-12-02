@@ -16,9 +16,9 @@ export const Route = createFileRoute("/symulator")({
   },
   head: () => ({
     meta: [
-      { title: "Symulator decyzji – Uwaga Kleszcz!" },
+      { title: "Symulator decyzji – Uwaga Kleszcze!" },
       { name: "description", content: "Wybierz właściwe postępowanie: przygotowanie do lasu, kontrola ciała, usuwanie kleszcza i niepokojące objawy." },
-      { property: "og:title", content: "Symulator decyzji – Uwaga Kleszcz!" },
+      { property: "og:title", content: "Symulator decyzji – Uwaga Kleszcze!" },
       { property: "og:description", content: "Sprawdź, czy wiesz, jak postąpić w terenie." },
     ],
   }),

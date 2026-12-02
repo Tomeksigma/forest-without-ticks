@@ -17,9 +17,9 @@ export const Route = createFileRoute("/regulamin")({
   },
   head: () => ({
     meta: [
-      { title: "Regulamin serwisu – Uwaga Kleszcz!" },
-      { name: "description", content: "Regulamin korzystania z serwisu internetowego Uwaga Kleszcz!." },
-      { property: "og:title", content: "Regulamin serwisu – Uwaga Kleszcz!" },
+      { title: "Regulamin serwisu – Uwaga Kleszcze!" },
+      { name: "description", content: "Regulamin korzystania z serwisu internetowego Uwaga Kleszcze!." },
+      { property: "og:title", content: "Regulamin serwisu – Uwaga Kleszcze!" },
       { property: "og:description", content: "Zasady korzystania z serwisu edukacyjnego o kleszczach." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

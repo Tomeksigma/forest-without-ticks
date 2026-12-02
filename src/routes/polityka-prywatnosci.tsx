@@ -18,10 +18,10 @@ export const Route = createFileRoute("/polityka-prywatnosci")({
   },
   head: () => ({
     meta: [
-      { title: "Polityka prywatności – Uwaga Kleszcz!" },
-      { name: "description", content: "Zasady przetwarzania danych osobowych w serwisie edukacyjnym Uwaga Kleszcz!." },
-      { property: "og:title", content: "Polityka prywatności – Uwaga Kleszcz!" },
-      { property: "og:description", content: "Polityka prywatności serwisu internetowego Uwaga Kleszcz!." },
+      { title: "Polityka prywatności – Uwaga Kleszcze!" },
+      { name: "description", content: "Zasady przetwarzania danych osobowych w serwisie edukacyjnym Uwaga Kleszcze!." },
+      { property: "og:title", content: "Polityka prywatności – Uwaga Kleszcze!" },
+      { property: "og:description", content: "Polityka prywatności serwisu internetowego Uwaga Kleszcze!." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

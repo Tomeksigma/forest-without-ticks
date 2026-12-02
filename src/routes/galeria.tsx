@@ -14,9 +14,9 @@ export const Route = createFileRoute("/galeria")({
   },
   head: () => ({
     meta: [
-      { title: "Galeria prac konkursowych – Uwaga Kleszcz!" },
+      { title: "Galeria prac konkursowych – Uwaga Kleszcze!" },
       { name: "description", content: "Galeria projektów muralu nadesłanych na konkurs o profilaktyce chorób odkleszczowych." },
-      { property: "og:title", content: "Galeria prac konkursowych – Uwaga Kleszcz!" },
+      { property: "og:title", content: "Galeria prac konkursowych – Uwaga Kleszcze!" },
       { property: "og:description", content: "Projekty murali uczniów techników leśnych." },
     ],
   }),

@@ -67,7 +67,7 @@ export const Route = createFileRoute("/admin")({
   },
   head: () => ({
     meta: [
-      { title: "Panel Administratora – Uwaga Kleszcz!" },
+      { title: "Panel Administratora – Uwaga Kleszcze!" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

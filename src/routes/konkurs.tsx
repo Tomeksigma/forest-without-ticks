@@ -25,9 +25,9 @@ export const Route = createFileRoute("/konkurs")({
   },
   head: () => ({
     meta: [
-      { title: "Konkurs na mural – Uwaga Kleszcz!" },
+      { title: "Konkurs na mural – Uwaga Kleszcze!" },
       { name: "description", content: "Ogólnopolski konkurs dla uczniów technik leśnik na edukacyjny projekt muralu o profilaktyce chorób odkleszczowych. Pełny regulamin." },
-      { property: "og:title", content: "Konkurs na mural – Uwaga Kleszcz!" },
+      { property: "og:title", content: "Konkurs na mural – Uwaga Kleszcze!" },
       { property: "og:description", content: "Regulamin ogólnopolskiego konkursu edukacyjnego „Zauważ ryzyko, zanim kleszcz zauważy Ciebie”." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

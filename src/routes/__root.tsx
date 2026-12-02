@@ -92,9 +92,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       meta: [
         { charSet: "utf-8" },
         { name: "viewport", content: "width=device-width, initial-scale=1" },
-        { title: "Uwaga Kleszcz!" },
+        { title: "Uwaga Kleszcze!" },
         { property: "og:type", content: "website" },
-        { property: "og:site_name", content: "Uwaga Kleszcz!" },
+        { property: "og:site_name", content: "Uwaga Kleszcze!" },
         { property: "og:locale", content: "pl_PL" },
         ...(!isNoIndexRoute
           ? [{ property: "og:url", content: canonicalUrl }]
@@ -110,10 +110,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                       "@type": "WebSite",
                       "@id": `${SITE_URL}/#website`,
                       url: `${SITE_URL}/`,
-                      name: "Uwaga Kleszcz!",
+                      name: "Uwaga Kleszcze!",
                       alternateName: [
-                        "Uwaga Kleszcz",
                         "Uwaga Kleszcze",
+                        "Uwaga Kleszcz!",
+                        "Uwaga Kleszcz",
                         "uwagakleszcze.pl",
                       ],
                       description:
@@ -123,8 +124,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                     {
                       "@type": "EducationalOrganization",
                       "@id": `${SITE_URL}/#organization`,
-                      name: "Uwaga Kleszcz!",
-                      alternateName: "Uwaga Kleszcze",
+                      name: "Uwaga Kleszcze!",
+                      alternateName: ["Uwaga Kleszcze", "Uwaga Kleszcz!"],
                       url: `${SITE_URL}/`,
                       logo: `${SITE_URL}/favicon.png`,
                     },

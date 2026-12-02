@@ -39,7 +39,7 @@ export function SiteHeader() {
       </section>
       <header className="no-print sticky top-0 z-50 border-b bg-background/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3">
-          <Link to="/" className="text-xl font-semibold text-primary" style={{ fontFamily: "var(--font-display)" }}>Uwaga Kleszcz!</Link>
+          <Link to="/" className="whitespace-nowrap text-xl font-semibold text-primary" style={{ fontFamily: "var(--font-display)" }}>Uwaga Kleszcze!</Link>
           <button className="ml-auto rounded-md border px-3 py-1 text-sm xl:hidden" onClick={() => setOpen(!open)} aria-expanded={open}>Menu</button>
           <nav className={`${open ? "flex" : "hidden"} absolute left-0 right-0 top-full flex-col border-b bg-background p-4 xl:static xl:ml-auto xl:flex xl:flex-row xl:border-0 xl:bg-transparent xl:p-0`}>
             {nav.map((n) => (

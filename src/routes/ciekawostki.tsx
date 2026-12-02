@@ -19,9 +19,9 @@ export const Route = createFileRoute("/ciekawostki")({
   },
   head: () => ({
     meta: [
-      { title: "Czy wiesz, że…? Ciekawostki o kleszczach – Uwaga Kleszcz!" },
+      { title: "Czy wiesz, że…? Ciekawostki o kleszczach – Uwaga Kleszcze!" },
       { name: "description", content: "12 interaktywnych kart naukowych ciekawostek o kleszczach: biologia, siedliska i fakty medyczne, z grą „Zgadnij, zanim odkryjesz” i quizem końcowym." },
-      { property: "og:title", content: "Czy wiesz, że…? Ciekawostki o kleszczach – Uwaga Kleszcz!" },
+      { property: "og:title", content: "Czy wiesz, że…? Ciekawostki o kleszczach – Uwaga Kleszcze!" },
       { property: "og:description", content: "Odkryj naukowe tajemnice kleszczy. Sprawdź, co jest faktem, a co tylko popularnym mitem." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

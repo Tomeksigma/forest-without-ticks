@@ -16,9 +16,9 @@ export const Route = createFileRoute("/quiz-koncowy")({
   },
   head: () => ({
     meta: [
-      { title: "Quiz końcowy – Strefa Edukacji | Uwaga Kleszcz!" },
+      { title: "Quiz końcowy – Strefa Edukacji | Uwaga Kleszcze!" },
       { name: "description", content: "Jeden duży quiz z trzech modułów o kleszczach. Wynik z każdej części trafia na certyfikat." },
-      { property: "og:title", content: "Quiz końcowy – Uwaga Kleszcz!" },
+      { property: "og:title", content: "Quiz końcowy – Uwaga Kleszcze!" },
       { property: "og:description", content: "Sprawdź wiedzę z trzech modułów i odbierz certyfikat." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

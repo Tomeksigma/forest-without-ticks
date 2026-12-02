@@ -11,9 +11,9 @@ import { commonErrors, LESSON_A_TIMES, LESSON_B_TIMES, lessonMinutes, PASS_POINT
 export const Route = createFileRoute("/dla-nauczycieli")({
   head: () => ({
     meta: [
-      { title: "Strefa Nauczyciela – ucz przez działanie | Uwaga Kleszcz!" },
+      { title: "Strefa Nauczyciela – ucz przez działanie | Uwaga Kleszcze!" },
       { name: "description", content: "Dwie gotowe, interaktywne lekcje o kleszczach (15 i 45 minut) dla techników leśnych: gry, mapa, symulator i stacje zadaniowe." },
-      { property: "og:title", content: "Strefa Nauczyciela – Uwaga Kleszcz!" },
+      { property: "og:title", content: "Strefa Nauczyciela – Uwaga Kleszcze!" },
       { property: "og:description", content: "Interaktywne lekcje „Gotowi do lasu!” i „Leśni detektywi” prowadzone w całości na stronie." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

@@ -5,9 +5,9 @@ import fullVideo from "@/assets/videos/usuwanie-kleszcza-sceny.mp4.asset.json";
 export const Route = createFileRoute("/materialy-wideo")({
   head: () => ({
     meta: [
-      { title: "Materiały wideo – Uwaga Kleszcz!" },
+      { title: "Materiały wideo – Uwaga Kleszcze!" },
       { name: "description", content: "Filmy edukacyjne o usuwaniu kleszcza, obserwacji po ukłuciu i badaniach laboratoryjnych. Polskie napisy, bez dźwięku." },
-      { property: "og:title", content: "Materiały wideo – Uwaga Kleszcz!" },
+      { property: "og:title", content: "Materiały wideo – Uwaga Kleszcze!" },
       { property: "og:description", content: "Obejrzyj przygotowane filmy o postępowaniu po ukłuciu kleszcza z polskimi napisami." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -23,7 +23,7 @@ const films = [
 function VideoPage() {
   return (
     <main>
-      <PageHero kicker="Uwaga Kleszcz!" title="Materiały wideo">Postępowanie po ukłuciu kleszcza — filmy z polskimi napisami, bez dźwięku.</PageHero>
+      <PageHero kicker="Uwaga Kleszcze!" title="Materiały wideo">Postępowanie po ukłuceniu kleszcza — filmy z polskimi napisami, bez dźwięku.</PageHero>
       <div className="mx-auto max-w-4xl px-4 pt-8">
         <p className="border-l-4 border-accent bg-accent/15 p-4 text-sm">Filmy są ilustracjami wygenerowanymi przez AI. Pokazany chwyt pęsety wymaga weryfikacji medycznej — filmy nie zastępują sprawdzonej instrukcji ani konsultacji lekarskiej.</p>
       </div>

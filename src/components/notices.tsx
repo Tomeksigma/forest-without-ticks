@@ -17,7 +17,7 @@ export function ProgressNotice() {
 export function HealthNotice() {
   return (
     <Notice>
-      Materiały udostępnione w serwisie „Uwaga Kleszcz!” mają charakter edukacyjny i informacyjny. Nie stanowią indywidualnej porady medycznej, diagnozy ani zaleceń terapeutycznych.
+      Materiały udostępnione w serwisie „Uwaga Kleszcze!” mają charakter edukacyjny i informacyjny. Nie stanowią indywidualnej porady medycznej, diagnozy ani zaleceń terapeutycznych.
       <br />W przypadku wystąpienia niepokojących objawów lub podejrzenia choroby odkleszczowej skontaktuj się z lekarzem. Nie opieraj decyzji dotyczących diagnostyki i leczenia wyłącznie na informacjach zamieszczonych na stronie.
     </Notice>
   );
