@@ -179,6 +179,16 @@ function Checklist({ groups }: { groups: { title: string; items: string[] }[] })
   );
 }
 
+function formatWordExamples(word: string): string {
+  const lower = word.toLowerCase();
+  if (lower === "borelioza") return "boreliozy, boreliozą";
+  if (lower === "antybiotyk") return "antybiotyku, antybiotyki";
+  if (lower === "kleszcz") return "kleszcza, kleszczy";
+  if (/[kg]$/.test(lower)) return `${word}u, ${word}i`;
+  if (lower.endsWith("a")) return `${word.slice(0, -1)}y, ${word.slice(0, -1)}ą`;
+  return `${word}u, ${word}y`;
+}
+
 function KeyQuestion({ m, done, texts }: { m: any; done: boolean; texts?: Record<string, string> }) {
   const word = texts?.[`unlock.module${m.n}.word`];
   const stem = texts?.[`unlock.module${m.n}.stem`];
@@ -192,7 +202,7 @@ function KeyQuestion({ m, done, texts }: { m: any; done: boolean; texts?: Record
       <h2 className="text-3xl font-semibold">Pytanie odblokowujące – Moduł {m.roman}</h2>
       <p className="mt-2 text-muted-foreground">Odpowiedz poprawnie, aby przejść dalej. Wróć do lekcji, jeśli musisz policzyć.</p>
       <div className="mt-6 rounded-lg border bg-card p-5">
-        <p className="font-medium">Ile razy w lekcjach tego modułu pojawia się słowo „{k.word}” (razem z odmianami, np. {k.word === "borelioza" ? "boreliozy, boreliozą" : `${k.word}u, ${k.word}y`})? Nie licz dopisków „Źródła”.</p>
+        <p className="font-medium">Ile razy w lekcjach tego modułu pojawia się słowo „{k.word}” (razem z odmianami, np. {formatWordExamples(k.word)})? Nie licz dopisków „Źródła”.</p>
         <div className="mt-4 flex flex-wrap gap-3">
           {k.options.map((o) => (
             <button key={o} onClick={() => { setPick(o); if (o === k.answer) saveKey(m.n); }} disabled={solved}

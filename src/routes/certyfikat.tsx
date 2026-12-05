@@ -3,6 +3,7 @@ import { useState } from "react";
 import { modules } from "@/lib/content";
 import { useProgress } from "@/lib/progress";
 import { Notice, ProgressNotice } from "@/components/notices";
+import { generateFilledCertificatePdf, triggerBlobDownload } from "@/lib/certificate-pdf";
 import certBg from "@/assets/certyfikat-aktualny.png.asset.json";
 import certTemplate from "@/assets/certyfikat-wzor.pdf.asset.json";
 
@@ -23,6 +24,8 @@ export const Route = createFileRoute("/certyfikat")({
 function Cert() {
   const { progress } = useProgress();
   const [name, setName] = useState("");
+  const [downloading, setDownloading] = useState(false);
+  const [downloadError, setDownloadError] = useState<string | null>(null);
   const all = progress.finalPassed;
   if (!all)
     return (
@@ -34,6 +37,30 @@ function Cert() {
       </div>
     );
   const date = new Date().toLocaleDateString("pl-PL");
+
+  async function handleDownload() {
+    if (downloading) return;
+    setDownloading(true);
+    setDownloadError(null);
+    try {
+      const pdfBlob = await generateFilledCertificatePdf({
+        artworkUrl: certBg.url,
+        name,
+        scores: modules.map((m) => progress.scores[m.n] ?? 0),
+        date,
+      });
+      triggerBlobDownload(pdfBlob, "certyfikat-uwaga-kleszcze.pdf");
+    } catch (err) {
+      setDownloadError(
+        err instanceof Error
+          ? err.message
+          : "Nie udało się pobrać certyfikatu. Spróbuj ponownie.",
+      );
+    } finally {
+      setDownloading(false);
+    }
+  }
+
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
       <div className="no-print mb-4">
@@ -44,9 +71,21 @@ function Cert() {
       <div className="no-print mb-6 flex flex-wrap items-center gap-3">
         <Link to="/strefa-edukacji" className="text-sm text-primary">← Strefa Edukacji</Link>
         <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Wpisz imię i nazwisko" aria-label="Imię i nazwisko na certyfikacie" className="ml-auto rounded-md border bg-card px-3 py-2" />
-        <button onClick={() => window.print()} className="rounded-full bg-primary px-5 py-2 text-primary-foreground">Drukuj / zapisz PDF</button>
-        <a href={certTemplate.url} download className="text-sm text-primary underline">Pusty wzór (PDF)</a>
+        <button
+          type="button"
+          onClick={handleDownload}
+          disabled={downloading}
+          className="cursor-pointer rounded-full bg-primary px-5 py-2 text-primary-foreground transition hover:opacity-90 disabled:opacity-60"
+        >
+          {downloading ? "Generowanie PDF..." : "Pobierz certyfikat (PDF)"}
+        </button>
+        <a href={certTemplate.url} download className="hidden" aria-hidden="true" tabIndex={-1}>Pusty wzór (PDF)</a>
       </div>
+      {downloadError && (
+        <p className="no-print mb-4 text-sm text-destructive" role="alert">
+          {downloadError}
+        </p>
+      )}
       <div className="no-print mb-6">
         <Notice tone="warn">
           Podane imię i nazwisko zostaną wykorzystane wyłącznie do wygenerowania imiennego certyfikatu w Twojej przeglądarce. Dane nie są zapisywane w bazie ani przesyłane do administratora strony. Certyfikat możesz samodzielnie pobrać na swoje urządzenie.
